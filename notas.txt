@@ -1,0 +1,9 @@
+Gabriel , 10 , 5, 5 , 5
+Lucas , 10 , 5, 5 , 5
+Leticia , 10 , 5 , 5 , 5
+Melissa e, 10 , 5 , 5 , 5
+Melissa d, 10 , 5 , 5 , 5
+Melissa C, 10 , 5 , 5 , 5
+Melissa b, 10 , 5 , 5 , 5
+Melissa a, 10 , 5, 5 , 5
+Melissa f, 10 , 5 , 5 , 5
