@@ -27,8 +27,7 @@ def media_notas(nome_arquivo):
         aluno = lista_notas[0]
         lista_notas.pop(0)
         media = lambda notas: sum([int(i) for i in notas]) / 4
-        print(media(lista_notas))
-        lista_media.append({aluno: media(lista_notas)})
+        lista_media.append({aluno:media(lista_notas)})
 
     return lista_media
 
